@@ -18,6 +18,7 @@ Ogni reel è fatto interamente con il codice:
 - **sottotitoli parola per parola**: [faster-whisper](https://github.com/SYSTRAN/faster-whisper) in locale, allineato al copione
 - **musica ed effetti sonori**: generati col codice (numpy), quindi senza problemi di licenza
 - **3D** (reel 04): [Three.js](https://threejs.org) dentro Remotion con `@remotion/three`, solo forme base, niente Blender
+- **3D "da film"** (reel 08): Three.js con shader scritti a mano e [postprocessing](https://github.com/pmndrs/postprocessing) (profondità di campo, bagliore, tono AgX, grana), niente modelli scaricati
 
 Strumenti in più: [`strumenti/sicurezza/controlla-segreti.py`](strumenti/sicurezza/controlla-segreti.py) controlla chiavi API, storia dei commit, `.env` e frontend prima del push.
 
@@ -32,6 +33,7 @@ Strumenti in più: [`strumenti/sicurezza/controlla-segreti.py`](strumenti/sicure
 | 05 | Smetti di pagare queste 3 app: QR code, unisci PDF, dividi spese | [`reel-05-app-gratis`](reel-05-app-gratis) · **[apri le app](https://binoita.github.io/bino-dev-reels/)** |
 | 06 | Un ordine nascosto per la tua AI (prompt injection) | [`reel-06-prompt-injection`](reel-06-prompt-injection) · **[prova la tua AI](https://binoita.github.io/bino-dev-reels/reel-06-prompt-injection/app/prova-la-tua-ai.html)** |
 | 07 | Le 5 frasi che ti dice l'AI (e il prompt anti-complimenti) | [`reel-07-frasi-ai`](reel-07-frasi-ai) |
+| 08 | Non è un film: una città 3D fatta solo di codice | [`reel-08-citta-film`](reel-08-citta-film) |
 
 ## Come si usa
 

@@ -1064,7 +1064,7 @@ export const Reel07: React.FC = () => {
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(20,20,20,0.10) 100%)" }} />
 
       <Audio name="Voce" src={staticFile("voce.wav")} />
-      <Audio name="Musica (generata)" src={s("musica")} volume={0.1} />
+      <Audio name="Musica (generata)" src={s("musica")} volume={0.075} />
       <Track name="Effetti">
         <Audio name="click anzi" src={s("click")} from={ANZI} volume={0.3} />
         <Audio name="digitazione 0" src={s("digitazione")} from={TIP0} durationInFrames={RAGIONE0 - TIP0} volume={0.14} />

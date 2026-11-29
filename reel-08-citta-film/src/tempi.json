@@ -1,0 +1,573 @@
+{
+  "durataMs": 26110,
+  "paragrafi": [
+    {
+      "indice": 0,
+      "testo": "Non è un film. È una città scritta in mille righe di codice.",
+      "startMs": 0,
+      "endMs": 3380
+    },
+    {
+      "indice": 1,
+      "testo": "Quasi quattromila palazzi, un milione di finestre, la pioggia e i riflessi nel fiume. Nessun modello 3D, nessuna ripresa.",
+      "startMs": 3720,
+      "endMs": 10720
+    },
+    {
+      "indice": 2,
+      "testo": "Poi arriva mezzanotte, e la città si spegne. Tutta, tranne una finestra.",
+      "startMs": 11160,
+      "endMs": 15720
+    },
+    {
+      "indice": 3,
+      "testo": "Ecco cos'è davvero: forme e luci, scritte da Claude.",
+      "startMs": 16100,
+      "endMs": 19100
+    },
+    {
+      "indice": 4,
+      "testo": "Cambi un numero, e nasce un'altra città. Il codice è gratis, link in bio. Mandalo a chi pensa che l'AI scriva solo testi.",
+      "startMs": 19420,
+      "endMs": 25680
+    }
+  ],
+  "captions": [
+    {
+      "text": "Non",
+      "startMs": 0,
+      "endMs": 120,
+      "timestampMs": 60,
+      "confidence": null
+    },
+    {
+      "text": " è",
+      "startMs": 120,
+      "endMs": 240,
+      "timestampMs": 180,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 240,
+      "endMs": 340,
+      "timestampMs": 290,
+      "confidence": null
+    },
+    {
+      "text": " film.",
+      "startMs": 340,
+      "endMs": 560,
+      "timestampMs": 450,
+      "confidence": null
+    },
+    {
+      "text": " È",
+      "startMs": 880,
+      "endMs": 1060,
+      "timestampMs": 970,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 1060,
+      "endMs": 1260,
+      "timestampMs": 1160,
+      "confidence": null
+    },
+    {
+      "text": " città",
+      "startMs": 1260,
+      "endMs": 1620,
+      "timestampMs": 1440,
+      "confidence": null
+    },
+    {
+      "text": " scritta",
+      "startMs": 1620,
+      "endMs": 2040,
+      "timestampMs": 1830,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 2040,
+      "endMs": 2220,
+      "timestampMs": 2130,
+      "confidence": null
+    },
+    {
+      "text": " mille",
+      "startMs": 2220,
+      "endMs": 2600,
+      "timestampMs": 2410,
+      "confidence": null
+    },
+    {
+      "text": " righe",
+      "startMs": 2600,
+      "endMs": 2860,
+      "timestampMs": 2730,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 2860,
+      "endMs": 2940,
+      "timestampMs": 2900,
+      "confidence": null
+    },
+    {
+      "text": " codice.",
+      "startMs": 2940,
+      "endMs": 3380,
+      "timestampMs": 3160,
+      "confidence": null,
+      "pageBreakAfter": true
+    },
+    {
+      "text": " Quasi",
+      "startMs": 3720,
+      "endMs": 4000,
+      "timestampMs": 3860,
+      "confidence": null
+    },
+    {
+      "text": " quattromila",
+      "startMs": 4000,
+      "endMs": 4600,
+      "timestampMs": 4300,
+      "confidence": null
+    },
+    {
+      "text": " palazzi,",
+      "startMs": 4600,
+      "endMs": 5160,
+      "timestampMs": 4880,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 5280,
+      "endMs": 5380,
+      "timestampMs": 5330,
+      "confidence": null
+    },
+    {
+      "text": " milione",
+      "startMs": 5380,
+      "endMs": 5760,
+      "timestampMs": 5570,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 5760,
+      "endMs": 5920,
+      "timestampMs": 5840,
+      "confidence": null
+    },
+    {
+      "text": " finestre,",
+      "startMs": 5920,
+      "endMs": 6460,
+      "timestampMs": 6190,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 6700,
+      "endMs": 6800,
+      "timestampMs": 6750,
+      "confidence": null
+    },
+    {
+      "text": " pioggia",
+      "startMs": 6800,
+      "endMs": 7180,
+      "timestampMs": 6990,
+      "confidence": null
+    },
+    {
+      "text": " e",
+      "startMs": 7180,
+      "endMs": 7260,
+      "timestampMs": 7220,
+      "confidence": null
+    },
+    {
+      "text": " i",
+      "startMs": 7260,
+      "endMs": 7320,
+      "timestampMs": 7290,
+      "confidence": null
+    },
+    {
+      "text": " riflessi",
+      "startMs": 7320,
+      "endMs": 7660,
+      "timestampMs": 7490,
+      "confidence": null
+    },
+    {
+      "text": " nel",
+      "startMs": 7660,
+      "endMs": 7820,
+      "timestampMs": 7740,
+      "confidence": null
+    },
+    {
+      "text": " fiume.",
+      "startMs": 7820,
+      "endMs": 8200,
+      "timestampMs": 8010,
+      "confidence": null
+    },
+    {
+      "text": " Nessun",
+      "startMs": 8440,
+      "endMs": 8820,
+      "timestampMs": 8630,
+      "confidence": null
+    },
+    {
+      "text": " modello",
+      "startMs": 8820,
+      "endMs": 9140,
+      "timestampMs": 8980,
+      "confidence": null
+    },
+    {
+      "text": " 3D,",
+      "startMs": 9140,
+      "endMs": 9520,
+      "timestampMs": 9330,
+      "confidence": null
+    },
+    {
+      "text": " nessuna",
+      "startMs": 9720,
+      "endMs": 10200,
+      "timestampMs": 9960,
+      "confidence": null
+    },
+    {
+      "text": " ripresa.",
+      "startMs": 10200,
+      "endMs": 10720,
+      "timestampMs": 10460,
+      "confidence": null,
+      "pageBreakAfter": true
+    },
+    {
+      "text": " Poi",
+      "startMs": 11160,
+      "endMs": 11360,
+      "timestampMs": 11260,
+      "confidence": null
+    },
+    {
+      "text": " arriva",
+      "startMs": 11360,
+      "endMs": 11900,
+      "timestampMs": 11630,
+      "confidence": null
+    },
+    {
+      "text": " mezzanotte,",
+      "startMs": 11900,
+      "endMs": 12460,
+      "timestampMs": 12180,
+      "confidence": null
+    },
+    {
+      "text": " e",
+      "startMs": 12880,
+      "endMs": 12900,
+      "timestampMs": 12890,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 12900,
+      "endMs": 13060,
+      "timestampMs": 12980,
+      "confidence": null
+    },
+    {
+      "text": " città",
+      "startMs": 13060,
+      "endMs": 13360,
+      "timestampMs": 13210,
+      "confidence": null
+    },
+    {
+      "text": " si",
+      "startMs": 13360,
+      "endMs": 13480,
+      "timestampMs": 13420,
+      "confidence": null
+    },
+    {
+      "text": " spegne.",
+      "startMs": 13480,
+      "endMs": 13900,
+      "timestampMs": 13690,
+      "confidence": null
+    },
+    {
+      "text": " Tutta,",
+      "startMs": 14160,
+      "endMs": 14680,
+      "timestampMs": 14420,
+      "confidence": null
+    },
+    {
+      "text": " tranne",
+      "startMs": 14740,
+      "endMs": 15120,
+      "timestampMs": 14930,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 15120,
+      "endMs": 15240,
+      "timestampMs": 15180,
+      "confidence": null
+    },
+    {
+      "text": " finestra.",
+      "startMs": 15240,
+      "endMs": 15720,
+      "timestampMs": 15480,
+      "confidence": null,
+      "pageBreakAfter": true
+    },
+    {
+      "text": " Ecco",
+      "startMs": 16100,
+      "endMs": 16420,
+      "timestampMs": 16260,
+      "confidence": null
+    },
+    {
+      "text": " cos'è",
+      "startMs": 16420,
+      "endMs": 16660,
+      "timestampMs": 16540,
+      "confidence": null
+    },
+    {
+      "text": " davvero:",
+      "startMs": 16660,
+      "endMs": 17040,
+      "timestampMs": 16850,
+      "confidence": null
+    },
+    {
+      "text": " forme",
+      "startMs": 17380,
+      "endMs": 17800,
+      "timestampMs": 17590,
+      "confidence": null
+    },
+    {
+      "text": " e",
+      "startMs": 17800,
+      "endMs": 17860,
+      "timestampMs": 17830,
+      "confidence": null
+    },
+    {
+      "text": " luci,",
+      "startMs": 17860,
+      "endMs": 18140,
+      "timestampMs": 18000,
+      "confidence": null
+    },
+    {
+      "text": " scritte",
+      "startMs": 18260,
+      "endMs": 18600,
+      "timestampMs": 18430,
+      "confidence": null
+    },
+    {
+      "text": " da",
+      "startMs": 18600,
+      "endMs": 18740,
+      "timestampMs": 18670,
+      "confidence": null
+    },
+    {
+      "text": " Claude.",
+      "startMs": 18740,
+      "endMs": 19100,
+      "timestampMs": 18920,
+      "confidence": null,
+      "pageBreakAfter": true
+    },
+    {
+      "text": " Cambi",
+      "startMs": 19420,
+      "endMs": 19720,
+      "timestampMs": 19570,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 19720,
+      "endMs": 19800,
+      "timestampMs": 19760,
+      "confidence": null
+    },
+    {
+      "text": " numero,",
+      "startMs": 19800,
+      "endMs": 20020,
+      "timestampMs": 19910,
+      "confidence": null
+    },
+    {
+      "text": " e",
+      "startMs": 20300,
+      "endMs": 20340,
+      "timestampMs": 20320,
+      "confidence": null
+    },
+    {
+      "text": " nasce",
+      "startMs": 20340,
+      "endMs": 20580,
+      "timestampMs": 20460,
+      "confidence": null
+    },
+    {
+      "text": " un'altra",
+      "startMs": 20580,
+      "endMs": 20780,
+      "timestampMs": 20680,
+      "confidence": null
+    },
+    {
+      "text": " città.",
+      "startMs": 20780,
+      "endMs": 21200,
+      "timestampMs": 20990,
+      "confidence": null
+    },
+    {
+      "text": " Il",
+      "startMs": 21640,
+      "endMs": 21780,
+      "timestampMs": 21710,
+      "confidence": null
+    },
+    {
+      "text": " codice",
+      "startMs": 21780,
+      "endMs": 22080,
+      "timestampMs": 21930,
+      "confidence": null
+    },
+    {
+      "text": " è",
+      "startMs": 22080,
+      "endMs": 22180,
+      "timestampMs": 22130,
+      "confidence": null
+    },
+    {
+      "text": " gratis,",
+      "startMs": 22180,
+      "endMs": 22640,
+      "timestampMs": 22410,
+      "confidence": null
+    },
+    {
+      "text": " link",
+      "startMs": 22780,
+      "endMs": 22880,
+      "timestampMs": 22830,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 22880,
+      "endMs": 23040,
+      "timestampMs": 22960,
+      "confidence": null
+    },
+    {
+      "text": " bio.",
+      "startMs": 23040,
+      "endMs": 23220,
+      "timestampMs": 23130,
+      "confidence": null
+    },
+    {
+      "text": " Mandalo",
+      "startMs": 23560,
+      "endMs": 23880,
+      "timestampMs": 23720,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 23880,
+      "endMs": 23960,
+      "timestampMs": 23920,
+      "confidence": null
+    },
+    {
+      "text": " chi",
+      "startMs": 23960,
+      "endMs": 24040,
+      "timestampMs": 24000,
+      "confidence": null
+    },
+    {
+      "text": " pensa",
+      "startMs": 24040,
+      "endMs": 24320,
+      "timestampMs": 24180,
+      "confidence": null
+    },
+    {
+      "text": " che",
+      "startMs": 24320,
+      "endMs": 24500,
+      "timestampMs": 24410,
+      "confidence": null
+    },
+    {
+      "text": " l'AI",
+      "startMs": 24500,
+      "endMs": 24740,
+      "timestampMs": 24620,
+      "confidence": null
+    },
+    {
+      "text": " scriva",
+      "startMs": 24740,
+      "endMs": 25100,
+      "timestampMs": 24920,
+      "confidence": null
+    },
+    {
+      "text": " solo",
+      "startMs": 25100,
+      "endMs": 25260,
+      "timestampMs": 25180,
+      "confidence": null
+    },
+    {
+      "text": " testi.",
+      "startMs": 25260,
+      "endMs": 25680,
+      "timestampMs": 25470,
+      "confidence": null
+    }
+  ]
+}

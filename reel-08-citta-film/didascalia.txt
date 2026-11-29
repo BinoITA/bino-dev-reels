@@ -1,0 +1,13 @@
+Città 3D fatta solo di codice con Claude: niente Blender, niente modelli 3D, niente riprese. 🌧️
+
+Quello che vedi è un file di testo: circa 1.000 righe che generano 3.938 palazzi, 1 milione di finestre, 12.885 lampioni, un fiume che riflette le luci e la pioggia. Cambi un numero (il "seme") e nasce un'altra città.
+
+Il prompt per partire, gratis (incollalo in Claude):
+
+"Crea un progetto Remotion con Three.js che genera una città di notte sotto la pioggia partendo da un numero (seme). Strade a griglia di larghezze diverse, un fiume a curva con tre ponti, palazzi a blocchi più alti verso il centro, con gradoni e antenne. Finestre fatte con uno shader: piani accesi a caso, luce ambrata e, in lontananza, la media dei colori per evitare il moiré. Lampioni e auto come punti luminosi, il fiume come uno specchio (Reflector) con increspature, nebbia e pioggia. Poi dai il look da film con la libreria postprocessing: profondità di campo, bagliore solo sulle luci, tono AgX, vignetta e un filo di grana. Niente modelli 3D o immagini scaricate: tutto codice. Prima di animare, fammi vedere un fotogramma fermo."
+
+Il codice completo è gratis su GitHub: github.com/BinoITA/bino-dev-reels (cartella reel-08-citta-film, link in bio). Musica ed effetti sono generati anche loro con il codice.
+
+Mandalo a chi pensa che l'AI scriva solo testi.
+
+#threejs #claude #animazione3d #creativecoding #intelligenzaartificiale
