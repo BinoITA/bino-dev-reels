@@ -1,0 +1,18 @@
+Aurora boreale fatta solo con il codice: Three.js e Remotion, zero riprese, zero modelli 3D. 🌌
+
+Come è fatta:
+• il cielo è uno shader: 72 strati di luce, uno sopra l'altro, con veli sottili che ondeggiano;
+• il lago ghiacciato è uno specchio, le montagne sono rumore matematico;
+• bagliore, tono AgX e un filo di grana per il look da film;
+• il loop è perfetto perché il tempo "gira in cerchio" dentro il rumore.
+
+Il prompt per partire (incollalo in Claude):
+"Crea in Three.js, dentro Remotion, un'aurora boreale sopra un lago ghiacciato, senza immagini né modelli scaricati. L'aurora è uno shader nel cielo: 72 piani a quote diverse, su ognuno un velo sottile che ondeggia, netto in basso e sfumato in alto, con raggi verticali fini, verde in basso e viola in cima. Il lago è uno specchio (Reflector) con un po' di brina; montagne fatte di rumore, con neve dove il terreno è dolce e roccia dove è ripido; pini fatti di coni e una baita con le finestre calde. Look da film con la libreria postprocessing: bagliore sulle luci, tono AgX, vignetta, grana leggera. Per un loop perfetto fai girare il tempo in cerchio dentro il rumore. Prima di animare, fammi vedere un fotogramma fermo."
+
+Mandalo a chi fa video o grafica: è tutto codice, ed è gratis.
+
+Cosa vorresti vedere fatto solo con il codice?
+
+#threejs #creativecoding #auroraboreale #animazione3d #claude
+
+Codice completo su github.com/BinoITA/bino-dev-reels (link in bio, cartella reel-09-aurora)
