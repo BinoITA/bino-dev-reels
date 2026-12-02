@@ -20,6 +20,7 @@ Ogni reel è fatto interamente con il codice:
 - **3D** (reel 04): [Three.js](https://threejs.org) dentro Remotion con `@remotion/three`, solo forme base, niente Blender
 - **3D "da film"** (reel 08): Three.js con shader scritti a mano e [postprocessing](https://github.com/pmndrs/postprocessing) (profondità di campo, bagliore, tono AgX, grana), niente modelli scaricati
 - **Aurora boreale** (reel 09): il cielo è uno shader a 72 strati, il lago uno specchio, le montagne rumore "a creste", con un loop perfetto perché il tempo gira in cerchio nel rumore
+- **12 città italiane** (reel 10): una scena Three.js per città, Bino fatto di 178 cubetti che cambiano materiale a ogni colpo del brano; i battiti li trova [`strumenti/suoni/battute.py`](strumenti/suoni/battute.py) (solo numpy)
 
 Strumenti in più: [`strumenti/sicurezza/controlla-segreti.py`](strumenti/sicurezza/controlla-segreti.py) controlla chiavi API, storia dei commit, `.env` e frontend prima del push.
 
@@ -36,6 +37,7 @@ Strumenti in più: [`strumenti/sicurezza/controlla-segreti.py`](strumenti/sicure
 | 07 | Le 5 frasi che ti dice l'AI (e il prompt anti-complimenti) | [`reel-07-frasi-ai`](reel-07-frasi-ai) |
 | 08 | Non è un film: una città 3D fatta solo di codice | [`reel-08-citta-film`](reel-08-citta-film) |
 | 09 | Questo cielo non esiste: un'aurora boreale fatta solo di codice | [`reel-09-aurora`](reel-09-aurora) |
+| 10 | 12 città italiane. C'è la tua? Bino cambia mondo a tempo di musica | [`reel-10-dodici-citta`](reel-10-dodici-citta) |
 
 ## Come si usa
 

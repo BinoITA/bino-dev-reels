@@ -1,0 +1,5 @@
+node_modules/
+out/
+# la musica è un brano commerciale: non va mai nel repository
+public/musica/*.wav
+public/musica/*.mp3

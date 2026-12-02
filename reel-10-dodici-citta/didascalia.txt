@@ -1,0 +1,15 @@
+12 città italiane fatte solo di codice con Claude: Bino diventa mosaico, pizza, vetro di Murano, lava e mortadella.
+
+Niente foto, niente modelli 3D scaricati, niente immagini generate dall'AI: ogni città è una scena Three.js scritta riga per riga, con il suo monumento e il suo materiale. Ravenna, Napoli, Lecce, Venezia, Firenze, Roma, Milano, Palermo, Catania, Torino, Bologna e Pisa.
+
+Il prompt per fare il Bino della tua città, gratis (incollalo in Claude):
+
+"Crea un unico file HTML con Three.js. Costruisci un robottino-TV in pixel art fatto di cubetti 3D (16 colonne per 17 righe: cornice dello schermo, schermo scuro, occhi e sorriso chiari, guance rosse, antenna con la lampadina, corpo, braccia e gambe). Poi trasformalo nel materiale tipico della mia città, [SCRIVI LA TUA CITTÀ]: scegli tu il materiale (un cibo, una pietra, un vetro...), con colore, lucentezza e rilievo veri, e tieni la faccia sempre leggibile. Dietro metti il monumento più riconoscibile della città, un po' sfocato, con la luce dell'ora d'oro e il suolo che riceve la sua ombra. Fai girare piano la camera intorno a lui e fallo saltellare a tempo. Niente immagini o modelli scaricati: tutto codice. Prima di animare, fammi vedere un fotogramma fermo."
+
+Il codice completo è gratis su GitHub: github.com/BinoITA/bino-dev-reels (link in bio).
+
+Mandalo a chi dice arancinO.
+
+Manca la tua città? Quale aggiungo nella parte 2?
+
+#threejs #claude #creativecoding #pixelart #animazione3d
